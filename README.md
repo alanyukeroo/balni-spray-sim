@@ -5,8 +5,8 @@ Simulation study for **Balni**, an AlohaMini2-based mobile manipulator with AM-A
 Same loop as the [broom study](https://github.com/alanyukeroo/balni-broom-sim): **scripted closed-loop expert → domain-randomized demos → LeRobot dataset → ACT → evaluation**. SAPIEN 3, `lerobot 0.7` container, one RTX 5090.
 
 <p align="center">
-  <img src="media/v1_seed40003_ok.gif" width="840"><br>
-  <em>v1 policy, success (seed 40003). Panels: debug view, head camera, wrist camera.</em>
+  <img src="media/v2_seed40001_ok.gif" width="840"><br>
+  <em>v2 policy, success (seed 40001, 4.5 cm from target). Panels: debug view, head camera, wrist camera.</em>
 </p>
 
 > Work in progress. This README is the progress log; the status table is updated after each run.
@@ -16,7 +16,9 @@ Same loop as the [broom study](https://github.com/alanyukeroo/balni-broom-sim): 
 | Version | Change | Demos kept / tried | Policy success (30 unseen seeds) | Held | Sprayed |
 |---|---|---|---|---|---|
 | v1 | 30 mm pads, 10–35% fill, 120 demos, ACT | 120 / 189 (63%) | **13%** (4/30) | 23/30 | 12/30 |
-| v2 | target visible to head cam, gripper load in state, 300 demos, 100k steps | 300 / 757 (40%) | *running* | | |
+| v2 | target visible to head cam at t=0, gripper load in state, 300 demos, 100k steps | 300 / 757 (40%) | **13%** (4/30) | 23/30 | 21/30 |
+
+v2 fires the trigger far more often (21/30 vs 12/30) and lands closer: 9 of 30 sprays within 10 cm, 5 more just outside the 4.5 cm hit radius (4.97, 5.2, 6.7, 8.3, 9.5 cm). Success is unchanged, so the bottleneck has moved from *grasp and squeeze* to *aim precision*.
 
 A success means the bottle is held, at least one spray was fired, and the spray landed within the hit radius of the target.
 
@@ -27,6 +29,19 @@ A success means the bottle is held, at least one spray was fired, and the spray 
   - Caveat: this also shifts targets toward the robot's side, so v1 and v2 are not evaluated on identical target distributions.
 - **No trigger feedback.** v2 adds `gripper_load` to the state (8-dim). It is the normalized PD effort of the gripper servo, which the real STS servos can report.
 - **More data:** 300 demos (12 parallel workers). Dataset conversion is sharded into 12 non-streaming jobs and merged with `aggregate_datasets` (`sim/agg.py`). This is about 3× faster than streaming encoding.
+
+## v2 finding: the target is visible at t=0, then the arm covers it
+
+<table><tr>
+<td><img src="media/v2_seed40000_t0.png" width="410"><br><em>t = 0: red target visible in the head camera (middle panel)</em></td>
+<td><img src="media/v2_seed40000_t1s.png" width="410"><br><em>t = 1 s: the reaching arm hides it</em></td>
+</tr></table>
+
+ACT sees only the current frame (`n_obs_steps=1`), so once the arm occludes the target the policy aims from memory it does not have. Candidate fixes for v3:
+
+1. Detect the target in the first frame and append its table xy to the state. This is cheap and realistic: a detector run once before the reach.
+2. Move or raise the head camera so the reach does not occlude the target.
+3. Give the policy observation history.
 
 ## Media
 
@@ -39,6 +54,8 @@ A success means the bottle is held, at least one spray was fired, and the spray 
 | | |
 |---|---|
 | Scripted expert | [`media/expert_seed2.mp4`](media/expert_seed2.mp4) |
+| v2 policy, success | [`media/v2_seed40001_ok.mp4`](media/v2_seed40001_ok.mp4) |
+| v2 policy, failures | [`media/v2_seed40000_fail.mp4`](media/v2_seed40000_fail.mp4) (sprays 5.0 cm off), [`media/v2_seed40004_fail.mp4`](media/v2_seed40004_fail.mp4) (drops the bottle, never sprays) |
 | v1 policy, success | [`media/v1_seed40003_ok.mp4`](media/v1_seed40003_ok.mp4) |
 | v1 policy, failures | [`media/v1_seed40000_fail.mp4`](media/v1_seed40000_fail.mp4), [`media/v1_seed40013_fail.mp4`](media/v1_seed40013_fail.mp4) |
 | v2 target visibility check | [`media/v2_target_visibility.png`](media/v2_target_visibility.png) |
