@@ -32,7 +32,7 @@ A success means the bottle is held, at least one spray was fired, and the spray 
 
 <table><tr>
 <td><img src="media/expert_seed2.gif" width="410"><br><em>Scripted expert</em></td>
-<td><img src="media/v1_seed40000_fail.gif" width="410"><br><em>v1 policy failure: sprays, but misses the hidden target</em></td>
+<td><img src="media/v1_seed40000_fail.gif" width="410"><br><em>v1 policy failure (seed 40000): holds the bottle but never fires the trigger</em></td>
 </tr></table>
 
 
