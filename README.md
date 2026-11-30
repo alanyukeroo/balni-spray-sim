@@ -4,6 +4,11 @@ Simulation study for **Balni**, an AlohaMini2-based mobile manipulator with AM-A
 
 Same loop as the [broom study](https://github.com/alanyukeroo/balni-broom-sim): **scripted closed-loop expert → domain-randomized demos → LeRobot dataset → ACT → evaluation**. SAPIEN 3, `lerobot 0.7` container, one RTX 5090.
 
+<p align="center">
+  <img src="media/v1_seed40003_ok.gif" width="840"><br>
+  <em>v1 policy, success (seed 40003). Panels: debug view, head camera, wrist camera.</em>
+</p>
+
 > Work in progress. This README is the progress log; the status table is updated after each run.
 
 ## Status
@@ -24,6 +29,12 @@ A success means the bottle is held, at least one spray was fired, and the spray 
 - **More data:** 300 demos (12 parallel workers). Dataset conversion is sharded into 12 non-streaming jobs and merged with `aggregate_datasets` (`sim/agg.py`). This is about 3× faster than streaming encoding.
 
 ## Media
+
+<table><tr>
+<td><img src="media/expert_seed2.gif" width="410"><br><em>Scripted expert</em></td>
+<td><img src="media/v1_seed40000_fail.gif" width="410"><br><em>v1 policy failure: sprays, but misses the hidden target</em></td>
+</tr></table>
+
 
 | | |
 |---|---|
