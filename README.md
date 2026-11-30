@@ -62,6 +62,24 @@ ACT sees only the current frame (`n_obs_steps=1`), so once the arm occludes the 
 
 Video panels, left to right: debug view, head camera (policy input), wrist camera (policy input).
 
+## Roadmap
+
+Sim, before hardware:
+- [x] v1: baseline ACT (13%)
+- [x] v2: visible target at t=0, gripper load in state (13%; more sprays, closer misses)
+- [ ] v3: detect the target in the first frame and append its table xy to the state
+- [ ] Per-frame camera jitter and table-height randomization
+- [ ] Recovery demos: perturb the expert mid-episode
+- [ ] Imperfect-motor stress test (`sim/motors.py`), as done for the broom
+- [ ] Eval on 50+ seeds with confidence intervals
+- [ ] Safety wrapper between policy and robot (joint, velocity and workspace limits, watchdog); count safe vs unsafe failures
+
+When hardware is ready:
+- [ ] Calibrate; fit the motor model from commanded-vs-read servo logs
+- [ ] Measure trigger force and spring stiffness; update the sim
+- [ ] Zero-shot test of the sim policy; log failure types
+- [ ] Teleop about 50–100 real demos; compare real-only, sim+real, and sim-pretrain → real fine-tune
+
 ## Layout
 
 - `sim/spray_env.py`: bottle model. The trigger is a prismatic slide with a pre-loaded spring; squeezing past `SPRAY_FRAC` of its travel fires one spray.
