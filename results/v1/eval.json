@@ -1,0 +1,689 @@
+{
+ "success_rate": 0.13333333333333333,
+ "results": [
+  {
+   "seed": 40000,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.20780818462371825,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 3.082,
+   "scale": 0.973,
+   "fill": 0.301,
+   "friction": 1.199,
+   "trig_k": 1238.466,
+   "gain_scale": 0.94,
+   "grip_force": 2.901,
+   "ambient": 0.304,
+   "pad_mu": 1.463,
+   "light": 0.836
+  },
+  {
+   "seed": 40001,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.17468647956848143,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.211,
+   "scale": 0.931,
+   "fill": 0.215,
+   "friction": 1.495,
+   "trig_k": 641.392,
+   "gain_scale": 1.25,
+   "grip_force": 3.469,
+   "ambient": 0.49,
+   "pad_mu": 1.211,
+   "light": 1.053
+  },
+  {
+   "seed": 40002,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.12133466005325316,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 2.987,
+   "scale": 1.042,
+   "fill": 0.343,
+   "friction": 1.482,
+   "trig_k": 797.955,
+   "gain_scale": 1.243,
+   "grip_force": 3.412,
+   "ambient": 0.454,
+   "pad_mu": 1.255,
+   "light": 0.915
+  },
+  {
+   "seed": 40003,
+   "success": true,
+   "held": true,
+   "peak_lift": 0.21185146570205687,
+   "sprays": [
+    {
+     "t": 379,
+     "tilt_deg": 72.4239501953125,
+     "flow": true,
+     "hit": [
+      -0.356,
+      -0.384,
+      0.45
+     ],
+     "dist": 0.02506766532192006
+    }
+   ],
+   "latency": 2,
+   "bottle_yaw": 3.059,
+   "scale": 1.046,
+   "fill": 0.298,
+   "friction": 1.053,
+   "trig_k": 1349.551,
+   "gain_scale": 1.239,
+   "grip_force": 2.983,
+   "ambient": 0.579,
+   "pad_mu": 1.471,
+   "light": 0.651
+  },
+  {
+   "seed": 40004,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.09942160844802855,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.206,
+   "scale": 0.992,
+   "fill": 0.13,
+   "friction": 1.121,
+   "trig_k": 1048.431,
+   "gain_scale": 1.097,
+   "grip_force": 2.962,
+   "ambient": 0.542,
+   "pad_mu": 1.319,
+   "light": 0.766
+  },
+  {
+   "seed": 40005,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.10360090732574462,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.019,
+   "scale": 0.975,
+   "fill": 0.207,
+   "friction": 1.35,
+   "trig_k": 860.931,
+   "gain_scale": 1.033,
+   "grip_force": 3.061,
+   "ambient": 0.516,
+   "pad_mu": 1.316,
+   "light": 0.98
+  },
+  {
+   "seed": 40006,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.036615747213363636,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.07,
+   "scale": 1.018,
+   "fill": 0.158,
+   "friction": 1.482,
+   "trig_k": 848.563,
+   "gain_scale": 0.936,
+   "grip_force": 3.088,
+   "ambient": 0.386,
+   "pad_mu": 1.233,
+   "light": 0.796
+  },
+  {
+   "seed": 40007,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.14473216533660888,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.235,
+   "scale": 0.987,
+   "fill": 0.256,
+   "friction": 1.291,
+   "trig_k": 1022.966,
+   "gain_scale": 1.104,
+   "grip_force": 3.26,
+   "ambient": 0.444,
+   "pad_mu": 1.237,
+   "light": 0.729
+  },
+  {
+   "seed": 40008,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.06775044202804564,
+   "sprays": [],
+   "latency": 1,
+   "bottle_yaw": 2.952,
+   "scale": 1.026,
+   "fill": 0.173,
+   "friction": 1.018,
+   "trig_k": 709.306,
+   "gain_scale": 0.92,
+   "grip_force": 2.861,
+   "ambient": 0.443,
+   "pad_mu": 1.46,
+   "light": 0.636
+  },
+  {
+   "seed": 40009,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.2179244041442871,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.164,
+   "scale": 0.939,
+   "fill": 0.134,
+   "friction": 1.154,
+   "trig_k": 607.262,
+   "gain_scale": 1.061,
+   "grip_force": 3.13,
+   "ambient": 0.558,
+   "pad_mu": 1.442,
+   "light": 0.805
+  },
+  {
+   "seed": 40010,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.15707652568817138,
+   "sprays": [
+    {
+     "t": 296,
+     "tilt_deg": 57.572296142578125,
+     "flow": true,
+     "hit": [
+      -0.438,
+      -0.289,
+      0.45
+     ],
+     "dist": 0.10965177032093877
+    }
+   ],
+   "latency": 0,
+   "bottle_yaw": 3.155,
+   "scale": 0.989,
+   "fill": 0.281,
+   "friction": 1.401,
+   "trig_k": 833.193,
+   "gain_scale": 1.209,
+   "grip_force": 3.06,
+   "ambient": 0.323,
+   "pad_mu": 1.4,
+   "light": 0.69
+  },
+  {
+   "seed": 40011,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.2051573872566223,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 2.966,
+   "scale": 0.956,
+   "fill": 0.121,
+   "friction": 1.491,
+   "trig_k": 707.089,
+   "gain_scale": 1.087,
+   "grip_force": 3.453,
+   "ambient": 0.465,
+   "pad_mu": 1.13,
+   "light": 0.995
+  },
+  {
+   "seed": 40012,
+   "success": true,
+   "held": true,
+   "peak_lift": 0.19524263143539428,
+   "sprays": [
+    {
+     "t": 432,
+     "tilt_deg": 70.31161499023438,
+     "flow": true,
+     "hit": [
+      -0.369,
+      -0.349,
+      0.45
+     ],
+     "dist": 0.024445736279414234
+    }
+   ],
+   "latency": 0,
+   "bottle_yaw": 3.258,
+   "scale": 0.971,
+   "fill": 0.241,
+   "friction": 1.128,
+   "trig_k": 970.766,
+   "gain_scale": 0.755,
+   "grip_force": 3.202,
+   "ambient": 0.356,
+   "pad_mu": 1.225,
+   "light": 0.622
+  },
+  {
+   "seed": 40013,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.1445548415184021,
+   "sprays": [
+    {
+     "t": 281,
+     "tilt_deg": 37.42686462402344,
+     "flow": true,
+     "hit": [
+      -0.702,
+      -0.425,
+      0.45
+     ],
+     "dist": 0.32406146575957123
+    }
+   ],
+   "latency": 1,
+   "bottle_yaw": 3.269,
+   "scale": 1.035,
+   "fill": 0.321,
+   "friction": 1.389,
+   "trig_k": 792.633,
+   "gain_scale": 1.089,
+   "grip_force": 3.305,
+   "ambient": 0.431,
+   "pad_mu": 1.243,
+   "light": 0.907
+  },
+  {
+   "seed": 40014,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.19742612838745116,
+   "sprays": [
+    {
+     "t": 301,
+     "tilt_deg": 67.26021575927734,
+     "flow": true,
+     "hit": [
+      -0.394,
+      -0.499,
+      0.45
+     ],
+     "dist": 0.13417224505710293
+    }
+   ],
+   "latency": 0,
+   "bottle_yaw": 3.182,
+   "scale": 1.026,
+   "fill": 0.275,
+   "friction": 1.28,
+   "trig_k": 898.976,
+   "gain_scale": 0.811,
+   "grip_force": 3.258,
+   "ambient": 0.326,
+   "pad_mu": 1.492,
+   "light": 0.795
+  },
+  {
+   "seed": 40015,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.16232292652130126,
+   "sprays": [
+    {
+     "t": 281,
+     "tilt_deg": 40.512542724609375,
+     "flow": true,
+     "hit": [
+      -0.617,
+      -0.345,
+      0.45
+     ],
+     "dist": 0.29594508985575274
+    }
+   ],
+   "latency": 1,
+   "bottle_yaw": 3.033,
+   "scale": 0.968,
+   "fill": 0.349,
+   "friction": 1.382,
+   "trig_k": 737.628,
+   "gain_scale": 1.219,
+   "grip_force": 3.296,
+   "ambient": 0.392,
+   "pad_mu": 1.183,
+   "light": 0.704
+  },
+  {
+   "seed": 40016,
+   "success": true,
+   "held": true,
+   "peak_lift": 0.1872038722038269,
+   "sprays": [
+    {
+     "t": 323,
+     "tilt_deg": 68.7940673828125,
+     "flow": true,
+     "hit": [
+      -0.359,
+      -0.366,
+      0.45
+     ],
+     "dist": 0.006294573534322071
+    }
+   ],
+   "latency": 0,
+   "bottle_yaw": 3.093,
+   "scale": 0.957,
+   "fill": 0.255,
+   "friction": 1.434,
+   "trig_k": 753.889,
+   "gain_scale": 1.14,
+   "grip_force": 2.808,
+   "ambient": 0.431,
+   "pad_mu": 1.493,
+   "light": 0.935
+  },
+  {
+   "seed": 40017,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.2084320068359375,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 3.12,
+   "scale": 1.003,
+   "fill": 0.167,
+   "friction": 1.022,
+   "trig_k": 1252.319,
+   "gain_scale": 1.147,
+   "grip_force": 3.315,
+   "ambient": 0.552,
+   "pad_mu": 1.171,
+   "light": 0.693
+  },
+  {
+   "seed": 40018,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.17577438354492186,
+   "sprays": [
+    {
+     "t": 323,
+     "tilt_deg": 65.54841613769531,
+     "flow": true,
+     "hit": [
+      -0.391,
+      -0.324,
+      0.45
+     ],
+     "dist": 0.0667493083406232
+    }
+   ],
+   "latency": 1,
+   "bottle_yaw": 3.009,
+   "scale": 0.975,
+   "fill": 0.209,
+   "friction": 1.048,
+   "trig_k": 731.966,
+   "gain_scale": 1.106,
+   "grip_force": 3.144,
+   "ambient": 0.475,
+   "pad_mu": 1.213,
+   "light": 0.98
+  },
+  {
+   "seed": 40019,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.13213347196578978,
+   "sprays": [],
+   "latency": 1,
+   "bottle_yaw": 3.294,
+   "scale": 0.986,
+   "fill": 0.174,
+   "friction": 1.11,
+   "trig_k": 1264.194,
+   "gain_scale": 0.888,
+   "grip_force": 3.102,
+   "ambient": 0.403,
+   "pad_mu": 1.113,
+   "light": 0.863
+  },
+  {
+   "seed": 40020,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.2245915412902832,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 3.258,
+   "scale": 0.961,
+   "fill": 0.214,
+   "friction": 1.341,
+   "trig_k": 1112.413,
+   "gain_scale": 0.797,
+   "grip_force": 3.022,
+   "ambient": 0.552,
+   "pad_mu": 1.267,
+   "light": 0.976
+  },
+  {
+   "seed": 40021,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.18561278581619262,
+   "sprays": [
+    {
+     "t": 376,
+     "tilt_deg": 67.85737609863281,
+     "flow": true,
+     "hit": [
+      -0.363,
+      -0.316,
+      0.45
+     ],
+     "dist": 0.10507609484554517
+    }
+   ],
+   "latency": 0,
+   "bottle_yaw": 3.013,
+   "scale": 0.937,
+   "fill": 0.287,
+   "friction": 1.186,
+   "trig_k": 872.473,
+   "gain_scale": 0.954,
+   "grip_force": 3.089,
+   "ambient": 0.309,
+   "pad_mu": 1.309,
+   "light": 1.062
+  },
+  {
+   "seed": 40022,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.2055783152580261,
+   "sprays": [
+    {
+     "t": 325,
+     "tilt_deg": 70.97272491455078,
+     "flow": true,
+     "hit": [
+      -0.35,
+      -0.433,
+      0.45
+     ],
+     "dist": 0.10857385825140099
+    }
+   ],
+   "latency": 1,
+   "bottle_yaw": 3.319,
+   "scale": 0.941,
+   "fill": 0.332,
+   "friction": 1.397,
+   "trig_k": 885.347,
+   "gain_scale": 1.121,
+   "grip_force": 2.992,
+   "ambient": 0.46,
+   "pad_mu": 1.333,
+   "light": 1.075
+  },
+  {
+   "seed": 40023,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.17250661849975585,
+   "sprays": [
+    {
+     "t": 284,
+     "tilt_deg": 44.83576202392578,
+     "flow": true,
+     "hit": [
+      -0.576,
+      -0.316,
+      0.45
+     ],
+     "dist": 0.27027271097225436
+    }
+   ],
+   "latency": 2,
+   "bottle_yaw": 3.016,
+   "scale": 1.02,
+   "fill": 0.274,
+   "friction": 1.017,
+   "trig_k": 848.111,
+   "gain_scale": 1.113,
+   "grip_force": 2.94,
+   "ambient": 0.39,
+   "pad_mu": 1.22,
+   "light": 0.818
+  },
+  {
+   "seed": 40024,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.226419198513031,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.149,
+   "scale": 0.953,
+   "fill": 0.199,
+   "friction": 1.007,
+   "trig_k": 700.175,
+   "gain_scale": 1.159,
+   "grip_force": 2.946,
+   "ambient": 0.529,
+   "pad_mu": 1.482,
+   "light": 0.62
+  },
+  {
+   "seed": 40025,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.13102792501449584,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 3.107,
+   "scale": 0.997,
+   "fill": 0.297,
+   "friction": 1.215,
+   "trig_k": 733.882,
+   "gain_scale": 1.117,
+   "grip_force": 3.388,
+   "ambient": 0.383,
+   "pad_mu": 1.354,
+   "light": 0.834
+  },
+  {
+   "seed": 40026,
+   "success": false,
+   "held": false,
+   "peak_lift": 0.01757996082305907,
+   "sprays": [],
+   "latency": 0,
+   "bottle_yaw": 2.995,
+   "scale": 0.945,
+   "fill": 0.258,
+   "friction": 1.101,
+   "trig_k": 1243.051,
+   "gain_scale": 1.125,
+   "grip_force": 2.852,
+   "ambient": 0.383,
+   "pad_mu": 1.432,
+   "light": 0.888
+  },
+  {
+   "seed": 40027,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.17817150354385375,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 3.288,
+   "scale": 0.961,
+   "fill": 0.157,
+   "friction": 1.158,
+   "trig_k": 605.128,
+   "gain_scale": 0.867,
+   "grip_force": 3.164,
+   "ambient": 0.322,
+   "pad_mu": 1.419,
+   "light": 0.817
+  },
+  {
+   "seed": 40028,
+   "success": false,
+   "held": true,
+   "peak_lift": 0.19174896478652953,
+   "sprays": [],
+   "latency": 2,
+   "bottle_yaw": 3.258,
+   "scale": 0.946,
+   "fill": 0.241,
+   "friction": 1.469,
+   "trig_k": 1148.619,
+   "gain_scale": 0.935,
+   "grip_force": 3.26,
+   "ambient": 0.592,
+   "pad_mu": 1.33,
+   "light": 0.806
+  },
+  {
+   "seed": 40029,
+   "success": true,
+   "held": true,
+   "peak_lift": 0.21693431138992308,
+   "sprays": [
+    {
+     "t": 342,
+     "tilt_deg": 73.25274658203125,
+     "flow": true,
+     "hit": [
+      -0.347,
+      -0.366,
+      0.45
+     ],
+     "dist": 0.011857645881644526
+    }
+   ],
+   "latency": 2,
+   "bottle_yaw": 3.036,
+   "scale": 1.01,
+   "fill": 0.186,
+   "friction": 1.336,
+   "trig_k": 760.226,
+   "gain_scale": 1.188,
+   "grip_force": 3.183,
+   "ambient": 0.542,
+   "pad_mu": 1.395,
+   "light": 1.04
+  }
+ ]
+}

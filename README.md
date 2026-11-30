@@ -1,0 +1,51 @@
+# Balni spray bottle: sim-first ACT policy
+
+Simulation study for **Balni**, an AlohaMini2-based mobile manipulator with AM-ARM200 arms. The task: grasp a trigger spray bottle at the neck (fixed jaw behind the neck, moving jaw on the trigger), lift it, aim the nozzle at a red target on the table, and squeeze the trigger.
+
+Same loop as the [broom study](https://github.com/alanyukeroo/balni-broom-sim): **scripted closed-loop expert → domain-randomized demos → LeRobot dataset → ACT → evaluation**. SAPIEN 3, `lerobot 0.7` container, one RTX 5090.
+
+> Work in progress. This README is the progress log; the status table is updated after each run.
+
+## Status
+
+| Version | Change | Demos kept / tried | Policy success (30 unseen seeds) | Held | Sprayed |
+|---|---|---|---|---|---|
+| v1 | 30 mm pads, 10–35% fill, 120 demos, ACT | 120 / 189 (63%) | **13%** (4/30) | 23/30 | 12/30 |
+| v2 | target visible to head cam, gripper load in state, 300 demos, 100k steps | 300 / 757 (40%) | *running* | | |
+
+A success means the bottle is held, at least one spray was fired, and the spray landed within the hit radius of the target.
+
+## v1 → v2: what was wrong
+
+- **The target was invisible to the policy.** In 10 of 12 sampled seeds the red target had 0 visible pixels in the head camera: it sat behind the bottle and arm along the camera ray. The policy could pick up and squeeze, but it had to guess where to aim. Its hits landed 0.6–2.5 cm away, its misses 7–32 cm.
+  - Fix: resample the target until at least 60 head-camera pixels change when it is hidden (`_visible_target` in `sim/spray.py`). Seeds that are still hidden are skipped during demo generation.
+  - Caveat: this also shifts targets toward the robot's side, so v1 and v2 are not evaluated on identical target distributions.
+- **No trigger feedback.** v2 adds `gripper_load` to the state (8-dim). It is the normalized PD effort of the gripper servo, which the real STS servos can report.
+- **More data:** 300 demos (12 parallel workers). Dataset conversion is sharded into 12 non-streaming jobs and merged with `aggregate_datasets` (`sim/agg.py`). This is about 3× faster than streaming encoding.
+
+## Media
+
+| | |
+|---|---|
+| Scripted expert | [`media/expert_seed2.mp4`](media/expert_seed2.mp4) |
+| v1 policy, success | [`media/v1_seed40003_ok.mp4`](media/v1_seed40003_ok.mp4) |
+| v1 policy, failures | [`media/v1_seed40000_fail.mp4`](media/v1_seed40000_fail.mp4), [`media/v1_seed40013_fail.mp4`](media/v1_seed40013_fail.mp4) |
+| v2 target visibility check | [`media/v2_target_visibility.png`](media/v2_target_visibility.png) |
+
+Video panels, left to right: debug view, head camera (policy input), wrist camera (policy input).
+
+## Layout
+
+- `sim/spray_env.py`: bottle model. The trigger is a prismatic slide with a pre-loaded spring; squeezing past `SPRAY_FRAC` of its travel fires one spray.
+- `sim/spray.py`: episode, randomization, closed-loop expert, spray-event model.
+- `sim/motors.py`: imperfect servo model (offset, backlash, jitter, drift, late packets, encoder quantization). It is optional and off by default here.
+- `sim/gen_spray.py`, `sim/to_lerobot.py`, `sim/agg.py`, `sim/eval_spray.py`: the pipeline steps.
+- `sim/run_spray.sh`, `sim/run_spray2.sh`: the end-to-end v1 and v2 runs.
+- `diagnostics/`: scripts used to tune the grasp, the jaw pads and the reach.
+- `results/`: raw per-episode eval JSON.
+
+## Known limitations
+
+- Trigger force and spring stiffness are guesses; they are not yet measured on the real bottle.
+- Paths assume the lab workstation layout (`/home/gixadmin/balni_sim/broom`).
+- `balni_env.py` still has the base–table collision quirk noted in the broom repo.
